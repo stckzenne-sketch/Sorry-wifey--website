@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>I'm Sorry ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial;
+      background: linear-gradient(to right, pink, lightpink);
+      overflow: hidden;
+    }
+
+    .card {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: green;
+      color: white;
+    }
+
+    .no {
+      background: red;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>I'm Sorry 🥺</h1>
+  <p>Please forgive me ❤️</p>
+  <button class="yes" onclick="alert('I love you ❤️')">Yes</button>
+  <button class="no" onmouseover="moveButton()">No</button>
+</div>
+
+<script>
+function moveButton() {
+  const btn = document.querySelector('.no');
+  btn.style.top = Math.random() * window.innerHeight + "px";
+  btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
